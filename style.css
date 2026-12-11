@@ -238,7 +238,14 @@ p { color: var(--muted); }
 /* ---------- hero ---------- */
 .hero { position: relative; padding: 64px 0 56px; overflow: hidden; }
 .hero-grid { display: grid; grid-template-columns: 1.06fr 0.94fr; gap: 52px; align-items: center; }
-.hero h1 { margin: 22px 0 20px; }
+.hero h1 { margin: 22px 0 10px; }
+.hero-tagline {
+  margin: 0 0 14px;
+  font-size: 1.16rem;
+  font-weight: 700;
+  letter-spacing: -0.01em;
+  color: #cfdcf0;
+}
 .hero .lead { font-size: 1.08rem; }
 .hero-cta { display: flex; flex-wrap: wrap; gap: 13px; margin-top: 28px; }
 
