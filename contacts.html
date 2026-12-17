@@ -21,12 +21,12 @@
         <a href="index.html" data-nav="home">Головна</a>
         <a href="features.html" data-nav="features">Можливості</a>
         <a href="dashboard.html" data-nav="dashboard">Демо</a>
-        <a href="pricing.html" data-nav="pricing">Тарифи</a>
+        <a href="sources.html" data-nav="sources">Джерела</a>
         <a href="about.html" data-nav="about">Про сервіс</a>
         <a href="contacts.html" data-nav="contacts">Контакти</a>
       </nav>
       <div class="nav-actions">
-        <a href="contacts.html" class="btn btn-primary btn-sm">Почати безкоштовно</a>
+        <a href="dashboard.html" class="btn btn-primary btn-sm">Дивитись демо</a>
         <button class="burger" aria-label="Відкрити меню"><i></i></button>
       </div>
     </div>
@@ -38,7 +38,7 @@
         <div class="breadcrumbs"><a href="index.html">Головна</a><span>/</span>Контакти</div>
         <span class="eyebrow reveal"><span class="dot"></span>На зв'язку</span>
         <h1 class="reveal d1" style="margin-top:16px">Давайте <span class="grad-text">поговоримо</span></h1>
-        <p class="lead reveal d2">Покажемо платформу на ваших сценаріях, відповімо на питання щодо безпеки даних і допоможемо з вибором плану.</p>
+        <p class="lead reveal d2">Покажемо платформу на навчальних сценаріях, відповімо на запитання щодо безпеки даних і розповімо більше про можливості сервісу.</p>
       </div>
     </section>
 
@@ -74,12 +74,12 @@
             <span class="icon-box">
               <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>
             </span>
-            <div><b>Час відповіді</b><span>До 2 годин у робочі дні, 24/7 для клієнтів Business</span></div>
+            <div><b>Час відповіді</b><span>До 2 годин у робочі дні</span></div>
           </div>
         </div>
 
         <form class="form reveal d1" data-demo-form>
-          <h3 style="margin-bottom:18px">Запит на демонстрацію</h3>
+          <h3 style="margin-bottom:18px">Зворотний зв'язок</h3>
           <div class="form-row">
             <div class="field">
               <label for="name">Ім'я</label>
@@ -96,18 +96,18 @@
               <input id="company" name="company" type="text" placeholder="Назва компанії">
             </div>
             <div class="field">
-              <label for="size">Кількість активів</label>
-              <select id="size" name="size">
-                <option>До 50</option>
-                <option>50–250</option>
-                <option>250–1000</option>
-                <option>Більше 1000</option>
+              <label for="topic">Тема звернення</label>
+              <select id="topic" name="topic">
+                <option>Загальне питання</option>
+                <option>Демонстрація платформи</option>
+                <option>Співпраця</option>
+                <option>Інше</option>
               </select>
             </div>
           </div>
           <div class="field">
             <label for="message">Повідомлення</label>
-            <textarea id="message" name="message" placeholder="Коротко про інфраструктуру та задачу..."></textarea>
+            <textarea id="message" name="message" placeholder="Ваше запитання або пропозиція..."></textarea>
           </div>
           <button type="submit" class="btn btn-primary" style="width:100%">Надіслати запит</button>
           <p class="form-note">Натискаючи кнопку, ви погоджуєтесь з політикою конфіденційності. Демо-форма не надсилає дані.</p>
@@ -136,21 +136,21 @@
             </span>
             <span>CipherWatch<small>cyber tracker</small></span>
           </a>
-          <p>Вебтрекер кібербезпеки для команд, які хочуть бачити загрози раніше, ніж вони стануть проблемою.</p>
+          <p>Вебтрекінг кібербезпеки для команд, які хочуть бачити загрози раніше, ніж вони стануть проблемою.</p>
         </div>
         <div class="footer-col">
-          <h4>Продукт</h4>
+          <h4>Розділи</h4>
           <a href="features.html">Можливості</a>
           <a href="dashboard.html">Демо-панель</a>
-          <a href="pricing.html">Тарифи</a>
           <a href="about.html">Про сервіс</a>
+          <a href="sources.html">Джерела</a>
         </div>
         <div class="footer-col">
-          <h4>Ресурси</h4>
-          <a href="features.html">MITRE ATT&amp;CK</a>
-          <a href="about.html">Блог безпеки</a>
-          <a href="contacts.html">Підтримка</a>
-          <a href="contacts.html">Статус сервісу</a>
+          <h4>Корисні ресурси</h4>
+          <a href="https://attack.mitre.org/" target="_blank" rel="noopener">MITRE ATT&amp;CK</a>
+          <a href="https://owasp.org/www-project-top-ten/" target="_blank" rel="noopener">OWASP Top 10</a>
+          <a href="https://nvd.nist.gov/" target="_blank" rel="noopener">NVD / CVE</a>
+          <a href="https://cert.gov.ua/" target="_blank" rel="noopener">CERT-UA</a>
         </div>
         <div class="footer-col">
           <h4>Контакти</h4>
@@ -160,11 +160,12 @@
         </div>
       </div>
       <div class="footer-bottom">
-        <span>© <span data-year>2026</span> CipherWatch. Навчальний проєкт з дисципліни «Вступ до фаху».</span>
+        <span>© <span data-year>2026</span> CipherWatch. Навчальний інформаційний проєкт з дисципліни «Вступ до фаху».</span>
+        <span class="footer-credit">Виконала: Гуменчук Марина Сергіївна, група 2КН-26б</span>
         <div class="socials">
-          <a href="#" aria-label="Telegram"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="m22 2-7 20-4-9-9-4 20-7z"/></svg></a>
-          <a href="#" aria-label="LinkedIn"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="3" width="18" height="18" rx="3"/><path d="M8 11v6M8 8v.01M12 17v-4a2 2 0 0 1 4 0v4"/></svg></a>
-          <a href="#" aria-label="GitHub"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M9 19c-4 1.5-4-2.5-6-3m12 5v-3.5c0-1 .1-1.4-.5-2 2.8-.3 5.5-1.4 5.5-6a4.6 4.6 0 0 0-1.3-3.2 4.3 4.3 0 0 0-.1-3.2s-1-.3-3.4 1.3a11.6 11.6 0 0 0-6 0C6.8 3.1 5.8 3.4 5.8 3.4a4.3 4.3 0 0 0-.1 3.2A4.6 4.6 0 0 0 4.4 9.8c0 4.6 2.7 5.7 5.5 6-.6.6-.6 1.2-.5 2V21"/></svg></a>
+          <a href="https://t.me/" target="_blank" rel="noopener" aria-label="Telegram"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="m22 2-7 20-4-9-9-4 20-7z"/></svg></a>
+          <a href="https://www.linkedin.com/" target="_blank" rel="noopener" aria-label="LinkedIn"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="3" width="18" height="18" rx="3"/><path d="M8 11v6M8 8v.01M12 17v-4a2 2 0 0 1 4 0v4"/></svg></a>
+          <a href="https://github.com/" target="_blank" rel="noopener" aria-label="GitHub"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M9 19c-4 1.5-4-2.5-6-3m12 5v-3.5c0-1 .1-1.4-.5-2 2.8-.3 5.5-1.4 5.5-6a4.6 4.6 0 0 0-1.3-3.2 4.3 4.3 0 0 0-.1-3.2s-1-.3-3.4 1.3a11.6 11.6 0 0 0-6 0C6.8 3.1 5.8 3.4 5.8 3.4a4.3 4.3 0 0 0-.1 3.2A4.6 4.6 0 0 0 4.4 9.8c0 4.6 2.7 5.7 5.5 6-.6.6-.6 1.2-.5 2V21"/></svg></a>
         </div>
       </div>
     </div>

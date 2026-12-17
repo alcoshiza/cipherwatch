@@ -504,6 +504,41 @@ p { color: var(--muted); }
 .footer-col a { display: block; font-size: 0.87rem; color: var(--muted); padding: 5px 0; transition: 0.2s; }
 .footer-col a:hover { color: var(--cyan); transform: translateX(3px); }
 .footer-bottom { display: flex; align-items: center; justify-content: space-between; gap: 16px; margin-top: 40px; padding-top: 20px; border-top: 1px solid var(--line); font-size: 0.76rem; color: var(--dim); flex-wrap: wrap; }
+.footer-credit { color: #a5e8ff; font-weight: 700; font-size: 0.82rem; letter-spacing: 0.01em; }
+
+/* ---------- картки джерел ---------- */
+.src-card { display: flex; flex-direction: column; }
+.src-card .num { font-family: var(--mono); font-size: 0.62rem; letter-spacing: 0.18em; color: var(--dim); }
+.src-card h3 { margin: 12px 0 8px; }
+.src-card p { flex: 1; font-size: 0.88rem; }
+.src-card .src-link {
+  margin-top: 16px;
+  padding-top: 14px;
+  border-top: 1px solid var(--line);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  font-family: var(--mono);
+  font-size: 0.68rem;
+  color: #8ee9f7;
+  letter-spacing: 0.02em;
+}
+.src-card .src-link span { font-size: 0.9rem; line-height: 1; }
+
+.note-box {
+  display: flex;
+  gap: 16px;
+  align-items: flex-start;
+  margin-top: 26px;
+  padding: 20px 22px;
+  border: 1px solid rgba(34, 211, 238, 0.25);
+  border-radius: var(--radius);
+  background: rgba(34, 211, 238, 0.05);
+}
+.note-box .icon-box { flex: none; width: 42px; height: 42px; }
+.note-box b { display: block; font-size: 0.95rem; margin-bottom: 4px; }
+.note-box p { font-size: 0.86rem; }
 .socials { display: flex; gap: 9px; }
 .socials a { width: 32px; height: 32px; display: grid; place-items: center; border: 1px solid var(--line); border-radius: 8px; color: #8b99b0; transition: 0.2s; }
 .socials a:hover { color: var(--cyan); border-color: rgba(34, 211, 238, 0.4); background: rgba(34, 211, 238, 0.07); }
